@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nife-restapi-mcp-server"
-version = "1.0.2"
+version = "1.0.3"
 description = "Dynamic MCP server that auto-generates tools from any REST API OpenAPI/Swagger schema"
 readme = "README.md"
 license = { file = "LICENSE" }
